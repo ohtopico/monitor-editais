@@ -1,15 +1,5 @@
 [
  {
-  "titulo": "259/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Ensino Básico, Técnico e Tecnológico",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/259-2026",
-  "fonte": "UFSM - Editais",
-  "detalhes": "",
-  "lugares": [
-   "UFSM - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "Edital nº 477/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Lista preliminar de inscrições homologadas",
   "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49255-edital-nº-477-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-lista-preliminar-de-inscrições-homologadas",
   "fonte": "IFFar - Editais",
@@ -32,6 +22,16 @@
  {
   "titulo": "250/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
   "link": "https://www.ufsm.br/pro-reitorias/progep/editais/250-2025",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "259/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Ensino Básico, Técnico e Tecnológico",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/259-2026",
   "fonte": "UFSM - Editais",
   "detalhes": "",
   "lugares": [
@@ -88,17 +88,6 @@
    "Instituto Federal Farroupilha"
   ],
   "data": "2026-11-23T08:00:00+00:00"
- },
- {
-  "titulo": "UFSM abre concurso para dois professores no campus de Cachoeira do Sul",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnFLT1lmQnQwclg5YU5UT3Q2UXpacU10Z2hRY0ZmZ2U2NTdGUV9pQm5MZjdkREFHeDh0TXpYUlNDeXZOWlZKMkoxSndIbWpaR3J2anJ5WTV6dy1mRGlEeGJqSVBzNDhaeGJsWGJVNkVsOVhDSmYwSHVaLUZfeUNMMGstRl9oU3Qtb1RtWXJPZU9ZZlI0bzJxMGdtSnkyNTh0VUVuZzNOSWo2YUN0YjE0?oc=5",
-  "fonte": "Google Notícias · Fatos 24h",
-  "detalhes": "",
-  "lugares": [
-   "Cachoeira do Sul",
-   "UFSM"
-  ],
-  "data": "2026-11-04T04:01:47+00:00"
  },
  {
   "titulo": "UFSM - RS abre concurso para professores do magistério superior",
