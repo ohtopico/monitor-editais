@@ -30,16 +30,6 @@
   "data": null
  },
  {
-  "titulo": "IFFar - RS abre seleção para professores substitutos no campus Alegrete",
-  "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete",
-  "fonte": "PCI Concursos",
-  "detalhes": "2 vagas até R$ 8.340,33 Professor Substituto Superior · inscrições até 03/01/2027",
-  "lugares": [
-   "IFFar"
-  ],
-  "data": null
- },
- {
   "titulo": "Prefeitura de Herveiras - RS abre processo seletivo para profissionais da educação com 27 vagas",
   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas",
   "fonte": "PCI Concursos",
@@ -56,6 +46,16 @@
   "detalhes": "",
   "lugares": [
    "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "IFFar - RS abre seleção para professores substitutos no campus Alegrete",
+  "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete",
+  "fonte": "PCI Concursos",
+  "detalhes": "2 vagas até R$ 8.340,33 Professor Substituto Superior · inscrições até 03/01/2027",
+  "lugares": [
+   "IFFar"
   ],
   "data": null
  },
@@ -97,7 +97,7 @@
   "lugares": [
    "IFFar"
   ],
-  "data": "2026-12-12T02:00:26+00:00"
+  "data": "2026-12-11T08:00:00+00:00"
  },
  {
   "titulo": "Concurso UFSM: edital 252/2026 abre 6 vagas de professor no RS",
