@@ -1,15 +1,5 @@
 [
  {
-  "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "Edital nº 497/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Anulação de editais",
   "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49425-edital-nº-497-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-anulação-de-editais",
   "fonte": "IFFar - Editais",
@@ -30,12 +20,22 @@
   "data": null
  },
  {
-  "titulo": "Prefeitura de Mato Leitão - RS abre até 55 vagas emergenciais na área da educação",
-  "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mato-leitao-rs-abre-ate-55-vagas-emergenciais-na-area-da-educacao",
-  "fonte": "PCI Concursos",
-  "detalhes": "55 vagas até R$ 2.893,98 Professor, Monitor de Apoio Médio / Superior · inscrições até 29/12/2026",
+  "titulo": "247/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/247-2026",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
   "lugares": [
-   "Mato Leitão"
+   "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "282/2026 – Concurso Docente para Professor da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/282-2026",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
   ],
   "data": null
  },
@@ -50,6 +50,37 @@
   "data": null
  },
  {
+  "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
+  "fonte": "IFFar - Editais",
+  "detalhes": "",
+  "lugares": [
+   "IFFar - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "IFFar - RS abre processo seletivo para professor substituto de administração em Frederico Westphalen",
+  "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-processo-seletivo-para-professor-substituto-de-administracao-em-frederico-westphalen",
+  "fonte": "PCI Concursos",
+  "detalhes": "1 vaga até R$ 8.340,33 Professor substituto Superior · inscrições até 28/12/2026",
+  "lugares": [
+   "IFFar",
+   "Instituto Federal Farroupilha"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "Prefeitura de Mato Leitão - RS abre até 55 vagas emergenciais na área da educação",
+  "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mato-leitao-rs-abre-ate-55-vagas-emergenciais-na-area-da-educacao",
+  "fonte": "PCI Concursos",
+  "detalhes": "55 vagas até R$ 2.893,98 Professor, Monitor de Apoio Médio / Superior · inscrições até 29/12/2026",
+  "lugares": [
+   "Mato Leitão"
+  ],
+  "data": null
+ },
+ {
   "titulo": "IFFar - RS abre seleção para professores substitutos no campus Alegrete",
   "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete",
   "fonte": "PCI Concursos",
@@ -58,6 +89,16 @@
    "IFFar"
   ],
   "data": null
+ },
+ {
+  "titulo": "UFSM abre concurso para 5 vagas de Professor Assistente com salário de R$ 13.753",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFNfQ2JGOHY2RHFwNWpOLVFVaEdEc3ZzV19YNEJUdVFOaHNScHRoc0FVLVcyZ21jckhUdlhnVHVrOHc0VGFqOWlfcWc4TnlLUW9ZTEM3cXZCMnNPWUE4dmVHRF9EZkVfWThqbFdaSk1PckVTUEFIZGpiTk1vX21GZnJHangyVkY1T3YxNDl5R3lacUpCLVFEZV9XMDd1Z0FDUXlsdQ?oc=5",
+  "fonte": "Google Notícias · Meu Preparatório",
+  "detalhes": "",
+  "lugares": [
+   "UFSM"
+  ],
+  "data": "2026-12-24T15:40:24+00:00"
  },
  {
   "titulo": "UFSM - RS abre concurso público para o cargo de professor do magistério superior",
@@ -120,16 +161,6 @@
   "data": "2026-12-16T18:41:29+00:00"
  },
  {
-  "titulo": "IFFar - RS abre processo seletivo para professor substituto de administração em Frederico Westphalen",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3lCVElueWRsOGUzU01hejQ4cWN3Z3Zvdk85Z0JGSldYZnppakJTdFpvei15SXE2V1A2MzluZ1lrMC05cXp0ZlNCUEYydWdMaFBtQnZRTF9vYkZJZUlzODZOMDZSOFNsdWR5a2R3bzBfZzVIV1BfeG1PaDU3RGVmcmRUNVNaUGd0QTlxR3pueUQ1UFVacUVLbjF0dTRCZGl0WXhzT3RlWFJkYXlYbFJPam8yaUVlWXQyRXF6ZHgyS1pEOU1YYXlIMkM4SDk0NFM0RGdXbXJB?oc=5",
-  "fonte": "Google Notícias · PCI Concursos",
-  "detalhes": "",
-  "lugares": [
-   "IFFar"
-  ],
-  "data": "2026-12-16T13:54:41+00:00"
- },
- {
   "titulo": "IFFar - RS abre vagas para professor substituto em Frederico Westphalen",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGpDY2NvbnB2VlZnbDdjd3ZpSG92Z3FuaUJkNXZSTVJROWM1TThPeGNsbjFsMkQwSGt6OG4xaU9IejRfTzVBckt2Q2t3T3BmOE5PeGZwSWZTNWhBejRLbGFHNXpPMERaUjlEMzBOSkVnenhDNTQtQ3JVNXB5WUFXUXg2TG9INWs4cDNkUnU3UG5kRk9JZEdxeXdWWDVYVmlaTUxrVDBnTEtvalFiSFlJ?oc=5",
   "fonte": "Google Notícias · PCI Concursos",
@@ -168,15 +199,5 @@
    "Instituto Federal Farroupilha"
   ],
   "data": "2026-11-23T08:00:00+00:00"
- },
- {
-  "titulo": "Resultado Final – Edital de credenciamento de docentes para atuação no PPGECAM",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORld4VVF5NzF4SDYyMEpGcHZRV0hzOVVYMlJZN2duUnBvZ0hhaC1zbXpxRGVJU1VuR1Rua0EwU2wwcFRsOGZMblZPNGhHTUdCTEc3Q0EwZjh0VjRqN1dwYVd4MlpmZFVUdWZDZ2NIU1E0b2pfOU41MDkzYl96TjV5U2lsZ1ZXOXFiTmhNWVYxRnVoYVJZNzJ3RWp4d2tkaDVzUkt0bndlSUJsREVBVEtVN3FQQTFiVlVTSmNMM24xdnJRcEFFYU5KUkRNM3Fuc0RETHAybTdRRV9NRnJSVlplX1RR0gHnAUFVX3lxTFBpcVIzNkpvaGJmWW9iX3R1TkJMRlZGY3kyOVZ6X0VGOEwwelYzTjNiRmZIY3h2Ni1tNE5CbkdjdEdDclVMcHJnM1VpWFhrV09vUTY0bm9DeDJPVTA4dVo4ajdtMmlhR21ReFpLUkRfYnp6dTB5ZTFaRUNVOEdVX3VoWHoyY1NieG9kdTBaWVQwMWZrbXREZEUwWTNEaGMzMnhya05wLW5XQ0h4SFNRamVybmowY2lfdGpTMDZzTEdXdHlZd1NsUEs0QzhQTlJabmR0ZHduR2JpSWpELXgweUx5RzZmeTJ3Yw?oc=5",
-  "fonte": "Google Notícias · UFSM",
-  "detalhes": "",
-  "lugares": [
-   "UFSM"
-  ],
-  "data": "2026-11-09T08:00:00+00:00"
  }
 ]
