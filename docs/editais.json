@@ -1,15 +1,5 @@
 [
  {
-  "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "Edital nº 497/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Anulação de editais",
   "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49425-edital-nº-497-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-anulação-de-editais",
   "fonte": "IFFar - Editais",
@@ -30,16 +20,6 @@
   "data": null
  },
  {
-  "titulo": "247/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/247-2026",
-  "fonte": "UFSM - Editais",
-  "detalhes": "",
-  "lugares": [
-   "UFSM - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "282/2026 – Concurso Docente para Professor da Carreira do Magistério Superior",
   "link": "https://www.ufsm.br/pro-reitorias/progep/editais/282-2026",
   "fonte": "UFSM - Editais",
@@ -56,6 +36,26 @@
   "detalhes": "",
   "lugares": [
    "IFFar - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
+  "fonte": "IFFar - Editais",
+  "detalhes": "",
+  "lugares": [
+   "IFFar - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "247/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/247-2026",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
   ],
   "data": null
  },
