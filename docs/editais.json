@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Edital nº 502/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Resultado da análise documental dos candidatos inscritos na cota que não realiza heteroidentificação",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49450-edital-nº-502-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-resultado-da-análise-documental-dos-candidatos-inscritos-na-cota-que-não-realiza-heteroidentificação",
+  "fonte": "IFFar - Editais",
+  "detalhes": "",
+  "lugares": [
+   "IFFar - Editais"
+  ],
+  "data": null
+ },
+ {
   "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
   "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
   "fonte": "IFFar - Editais",
@@ -30,26 +40,6 @@
   "data": null
  },
  {
-  "titulo": "282/2026 – Concurso Docente para Professor da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/282-2026",
-  "fonte": "UFSM - Editais",
-  "detalhes": "",
-  "lugares": [
-   "UFSM - Editais"
-  ],
-  "data": null
- },
- {
-  "titulo": "Edital nº 502/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Resultado da análise documental dos candidatos inscritos na cota que não realiza heteroidentificação",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49450-edital-nº-502-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-resultado-da-análise-documental-dos-candidatos-inscritos-na-cota-que-não-realiza-heteroidentificação",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "Prefeitura de Mato Leitão - RS abre até 55 vagas emergenciais na área da educação",
   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mato-leitao-rs-abre-ate-55-vagas-emergenciais-na-area-da-educacao",
   "fonte": "PCI Concursos",
@@ -62,6 +52,16 @@
  {
   "titulo": "247/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
   "link": "https://www.ufsm.br/pro-reitorias/progep/editais/247-2026",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "282/2026 – Concurso Docente para Professor da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/282-2026",
   "fonte": "UFSM - Editais",
   "detalhes": "",
   "lugares": [
@@ -130,16 +130,6 @@
   "data": "2026-12-22T23:49:14+00:00"
  },
  {
-  "titulo": "Ronda PAT — Gestão Pública e Transparência| IFFar abre inscrições para professor substituto no Campus Alegrete",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmxuYzZzb3NaYS1sVVJtMXMxb3gydzFtWHhudGNwMTFQaGtJQjc4SUUwU1h5YVU0V1hXYzZuTk1YcGxhNWRod2FZSEM4LVVhemFfdTVkQ1dzb1dVTFFqYzRvRVhxZVZ5U0ZKSFlWTXpSWUVPMFRtbEFUeUNQYmVNcXFvLWt4UTJ3SDhic01WM2FUTnZJODNDbWdBUVV3QS1pYy1jWUd5MWFsZWJvWUlGemN6WldwUzNiMVZQZVJoXzVrNHZ3U2VHVWJmSzFOYmpFU2lyZmxDNA?oc=5",
-  "fonte": "Google Notícias · Portal Alegrete Tudo",
-  "detalhes": "",
-  "lugares": [
-   "IFFar"
-  ],
-  "data": "2026-12-22T16:12:50+00:00"
- },
- {
   "titulo": "Instituto Federal Farroupilha abre processo seletivo para professor substituto",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUUpGbHpGZXZUQkxnMHNRQ0lLSk9NWmtoR2hCQmFMdXdnZjRLYlB3VkdJb3VLRndzSE1tV3g5TjY3anJDb2dHYXhHSzc3SDdsOW14NUhLTEpTSHR4QUFNUEdhQ1NEejRXY1lybHlVZ0ZaTWZmRWRvemdldWhrNkxBU0FxNmtpZTdyalR3RHZDZlZnQXUtOTB2RXFWcHc0djVoRWNWWU44ek9ISkduUHc?oc=5",
   "fonte": "Google Notícias · Qconcursos Folha Dirigida",
@@ -157,7 +147,7 @@
   "lugares": [
    "IFFar"
   ],
-  "data": "2026-12-16T13:54:41+00:00"
+  "data": "2026-12-16T08:00:00+00:00"
  },
  {
   "titulo": "IFFar - RS abre vagas para professor substituto em Frederico Westphalen",
