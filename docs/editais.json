@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Edital nº 502/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Resultado da análise documental dos candidatos inscritos na cota que não realiza heteroidentificação",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49450-edital-nº-502-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-resultado-da-análise-documental-dos-candidatos-inscritos-na-cota-que-não-realiza-heteroidentificação",
+  "fonte": "IFFar - Editais",
+  "detalhes": "",
+  "lugares": [
+   "IFFar - Editais"
+  ],
+  "data": null
+ },
+ {
   "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
   "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
   "fonte": "IFFar - Editais",
@@ -20,46 +30,6 @@
   "data": null
  },
  {
-  "titulo": "100/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/100-2025",
-  "fonte": "UFSM - Editais",
-  "detalhes": "",
-  "lugares": [
-   "UFSM - Editais"
-  ],
-  "data": null
- },
- {
-  "titulo": "Edital nº 506/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Lista preliminar de inscritos",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49492-edital-nº-506-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-lista-preliminar-de-inscritos",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
-  "titulo": "Edital nº 502/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Resultado da análise documental dos candidatos inscritos na cota que não realiza heteroidentificação",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49450-edital-nº-502-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-resultado-da-análise-documental-dos-candidatos-inscritos-na-cota-que-não-realiza-heteroidentificação",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
-  "titulo": "303/2024 – Concurso Docente para Professor da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/303-2024",
-  "fonte": "UFSM - Editais",
-  "detalhes": "",
-  "lugares": [
-   "UFSM - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "264/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
   "link": "https://www.ufsm.br/pro-reitorias/progep/editais/264-2026",
   "fonte": "UFSM - Editais",
@@ -76,6 +46,36 @@
   "detalhes": "",
   "lugares": [
    "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "303/2024 – Concurso Docente para Professor da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/303-2024",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "100/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/100-2025",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "Edital nº 506/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Lista preliminar de inscritos",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49492-edital-nº-506-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-lista-preliminar-de-inscritos",
+  "fonte": "IFFar - Editais",
+  "detalhes": "",
+  "lugares": [
+   "IFFar - Editais"
   ],
   "data": null
  },
@@ -111,14 +111,14 @@
  },
  {
   "titulo": "UFSM abre concurso para professor assistente com vaga para Engenharia Elétrica em Cachoeira do Sul",
-  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcDltUlJTWTl6M203NnE1QTVScUhIZFBzMFFSRHFaU1hmRDlrQWczT1ExTGxFWkJnUkFGc05WR2lUeDljd19lbnRURnQyWGR1Rk12RndXWVhrTlFKNllQUWRub1lYcUtxN0dCX3RkSTV0bl9MODZVRTRqSXNNRk9CYWJNdTlaaGdXNURMQUtCdkYwT1RHUDEyYzIwZDVZeGFEaFFRTE9fOFluVWJnZ002WG5SUTBNUHJoc1FYT3JmZWNPQXE3UThLQ1laNUZyYTBTcEdjbzRHVXE2blpjcjBRelNMcHNtcnFVOTFaMlloZFZVZnpTLXo2V1RiY0NhVFXSAYQCQVVfeXFMTkZrLUNzcjRMbkRTalUwNXJKc3ZlRVAyTUdqRTFMLUdIWkJZYWxtNXlOd004Zk5jQkg4YlNSaGhuZDlQNVI5YmN1Q2VQeGF4TVFEcWgxeVdBMUxZZ0x4VEJhR0tQRER1WkgtblZYU0hUeTd4YnFqbnpHcm5INmJubDZrTUpYaEN1SWdEX2FVTVdZSzJJLUh2bVVVZHRxSVc0V0o4U0tKd2k2QV9lcWhUWmFyczlzd2ZMMGgwR2JTNFZKWkdpV0ZrTWx5YjNIRDVLNzhHcXdGc081R1poQTRMVEVxUXU3YnRGV01uZlJHMFJsMnZBdW9icHFHTmxmXzRfZjhnU08?oc=5",
-  "fonte": "Google Notícias · UFSM",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcF9YeDVwVDg2YTlBWWNjSTRXVm1JY0p5QTl2VjlmRTF5VDdlSzdDZmd0Sm1aeXl6SmxQOFRUOTFCNkgyUmhJdnVCQ0Eyc1R5Qk1RNEctaTdMa2VIXzNMa3ZTQWJ0a2NBOHJLTW5ob1hfc2VFblFva1EwZjZ4N0NhcVMweVNMR0Exa2xtelNWYjl1R3hGcTNCelFXS2x2b0U5WS0xWnJSYjJwUnRwYmVCLS1KRGpZUDNBYm13aEYzZ1h2cFAyaGZYRkpBc2o3dll6M1JPR2tvdi1TNmc?oc=5",
+  "fonte": "Google Notícias · Fatos 24h",
   "detalhes": "",
   "lugares": [
    "Cachoeira do Sul",
    "UFSM"
   ],
-  "data": "2026-12-28T10:41:59+00:00"
+  "data": "2026-12-29T00:20:47+00:00"
  },
  {
   "titulo": "UFSM abre concurso para 5 vagas de Professor Assistente com salário de R$ 13.753",
@@ -131,19 +131,19 @@
   "data": "2026-12-24T15:40:24+00:00"
  },
  {
-  "titulo": "UFSM - RS abre concurso público para o cargo de professor do magistério superior",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWWVLRjlESll5ODdnV01KZVJjaGl5Znd2UzBkRFJJYjM5bmhyUGFPbTdhblBGdEg4LUEyTW1wX0pYYjltdlV2aXhkSmN0M1dYa2FseUt2enhDU2kwOHQ0ZDVlUFNLSHBuNm9MNzhlQjBnby1GQUhKQ2RDVUV2NmMzWVlJdFVfY3ZGVktoa2kta0RrcGdHcTBrS3dOa3Z5a290Y1ZUOWRJV25IQWx1MGJjVkhwMTJVbkRlRmxR?oc=5",
-  "fonte": "Google Notícias · PCI Concursos",
+  "titulo": "UFSM-RS abre concurso com 5 vagas para Professores em três cidades",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdkNVUU9nV3NMbENzblRXTU1Jbjducm1EQ3JfYlVWOUs5THE1cVNYZkZpWGJfcl8zaHdrSEJab1dRNFZDNUdIeHpsLUFGY2QzTjZJTE1pRnMxcXB4MnJNTEx1WXlpSVcwUmMyeE9id2JQMzE4TEFXQU8ybVhuejdqUFBSLU56RWYxRThpWFNvVE5RdjRtODNNU1poTUtpalRJbmJCN3lCbDRHZG5OYjY1Q1lBZTJnZFV6eVhhRG5NNDc4cXRLSjV0V29xYm5BZw?oc=5",
+  "fonte": "Google Notícias · Ache Concursos",
   "detalhes": "",
   "lugares": [
    "UFSM"
   ],
-  "data": "2026-12-23T13:18:28+00:00"
+  "data": "2026-12-23T08:00:00+00:00"
  },
  {
-  "titulo": "UFSM-RS abre concurso com 5 vagas para Professores em três cidades",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdkNVUU9nV3NMbENzblRXTU1Jbjducm1EQ3JfYlVWOUs5THE1cVNYZkZpWGJfcl8zaHdrSEJab1dRNFZDNUdIeHpsLUFGY2QzTjZJTE1pRnMxcXB4MnJNTEx1WXlpSVcwUmMyeE9id2JQMzE4TEFXQU8ybVhuejdqUFBSLU56RWYxRThpWFNvVE5RdjRtODNNU1poTUtpalRJbmJCN3lCbDRHZG5OYjY1Q1lBZTJnZFV6eVhhRG5NNDc4cXRLSjV0V29xYm5BZw?oc=5",
-  "fonte": "Google Notícias · Ache Concursos",
+  "titulo": "UFSM - RS abre concurso público para o cargo de professor do magistério superior",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWWVLRjlESll5ODdnV01KZVJjaGl5Znd2UzBkRFJJYjM5bmhyUGFPbTdhblBGdEg4LUEyTW1wX0pYYjltdlV2aXhkSmN0M1dYa2FseUt2enhDU2kwOHQ0ZDVlUFNLSHBuNm9MNzhlQjBnby1GQUhKQ2RDVUV2NmMzWVlJdFVfY3ZGVktoa2kta0RrcGdHcTBrS3dOa3Z5a290Y1ZUOWRJV25IQWx1MGJjVkhwMTJVbkRlRmxR?oc=5",
+  "fonte": "Google Notícias · PCI Concursos",
   "detalhes": "",
   "lugares": [
    "UFSM"
@@ -178,7 +178,7 @@
   "lugares": [
    "Instituto Federal Farroupilha"
   ],
-  "data": "2026-12-16T18:41:29+00:00"
+  "data": "2026-12-16T08:00:00+00:00"
  },
  {
   "titulo": "IFFar - RS abre processo seletivo para professor substituto de administração em Frederico Westphalen",
