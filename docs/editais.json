@@ -1,25 +1,5 @@
 [
  {
-  "titulo": "Edital nº 506/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Lista preliminar de inscritos",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49492-edital-nº-506-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-lista-preliminar-de-inscritos",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
-  "titulo": "Edital nº 502/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Resultado da análise documental dos candidatos inscritos na cota que não realiza heteroidentificação",
-  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49450-edital-nº-502-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-resultado-da-análise-documental-dos-candidatos-inscritos-na-cota-que-não-realiza-heteroidentificação",
-  "fonte": "IFFar - Editais",
-  "detalhes": "",
-  "lugares": [
-   "IFFar - Editais"
-  ],
-  "data": null
- },
- {
   "titulo": "Edital nº 498/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Retificação do cronograma",
   "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49427-edital-nº-498-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-retificação-do-cronograma",
   "fonte": "IFFar - Editais",
@@ -40,8 +20,8 @@
   "data": null
  },
  {
-  "titulo": "264/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/264-2026",
+  "titulo": "100/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/100-2025",
   "fonte": "UFSM - Editais",
   "detalhes": "",
   "lugares": [
@@ -50,12 +30,22 @@
   "data": null
  },
  {
-  "titulo": "288/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/288-2025",
-  "fonte": "UFSM - Editais",
+  "titulo": "Edital nº 506/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Lista preliminar de inscritos",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49492-edital-nº-506-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-lista-preliminar-de-inscritos",
+  "fonte": "IFFar - Editais",
   "detalhes": "",
   "lugares": [
-   "UFSM - Editais"
+   "IFFar - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "Edital nº 502/2026 - Seleção de Professor Regente Bolsista para o Curso de Licenciatura em Matemática EaD/UAB - Resultado da análise documental dos candidatos inscritos na cota que não realiza heteroidentificação",
+  "link": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49450-edital-nº-502-2026-seleção-de-professor-regente-bolsista-para-o-curso-de-licenciatura-em-matemática-ead-uab-resultado-da-análise-documental-dos-candidatos-inscritos-na-cota-que-não-realiza-heteroidentificação",
+  "fonte": "IFFar - Editais",
+  "detalhes": "",
+  "lugares": [
+   "IFFar - Editais"
   ],
   "data": null
  },
@@ -70,8 +60,18 @@
   "data": null
  },
  {
-  "titulo": "100/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
-  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/100-2025",
+  "titulo": "264/2026 – Edital de Seleção Pública para Professor Substituto da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/264-2026",
+  "fonte": "UFSM - Editais",
+  "detalhes": "",
+  "lugares": [
+   "UFSM - Editais"
+  ],
+  "data": null
+ },
+ {
+  "titulo": "288/2025 – Concurso Docente para Professor da Carreira do Magistério Superior",
+  "link": "https://www.ufsm.br/pro-reitorias/progep/editais/288-2025",
   "fonte": "UFSM - Editais",
   "detalhes": "",
   "lugares": [
